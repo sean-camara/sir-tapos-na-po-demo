@@ -1,0 +1,48 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp4.MainPage">
+
+    <ScrollView>
+        <Grid Padding="20"
+              RowSpacing="10"
+              RowDefinitions="Auto, Auto, *">
+
+            <HorizontalStackLayout Spacing="10"
+                                   HorizontalOptions="Center"
+                                   Grid.Row="0">
+                <Label Text="Vertical Options"
+                       VerticalOptions="Center" />
+                <Button Text="Start" Clicked="OnVerticalStart" />
+                <Button Text="Center" Clicked="OnVerticalCenter" />
+                <Button Text="End" Clicked="OnVerticalEnd" />
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout Spacing="10"
+                                   HorizontalOptions="Center"
+                                   Grid.Row="1">
+                <Label Text="Horizontal Options"
+                       VerticalOptions="Center" />
+                <Button Text="Start" Clicked="OnHorizontalStart" />
+                <Button Text="Center" Clicked="OnHorizontalCenter" />
+                <Button Text="End" Clicked="OnHorizontalEnd" />
+            </HorizontalStackLayout>
+
+            <Frame Grid.Row="2"
+                   BorderColor="Black"
+                   BackgroundColor="Transparent"
+                   HasShadow="False"
+                   Padding="10"
+                   HorizontalOptions="Fill"
+                   VerticalOptions="Fill">
+
+                <Image x:Name="target"
+                       Source="sir_tapos_na_po.jpg"
+                       HeightRequest="200"
+                       WidthRequest="200"
+                       Aspect="AspectFit"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center" />
+            </Frame>
+        </Grid>
+    </ScrollView>
+</ContentPage>
